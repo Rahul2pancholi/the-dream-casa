@@ -65,10 +65,12 @@ export default function InteriorDesignerAhmedabadPage() {
                 Interior Design &amp; Turnkey Execution in Ahmedabad
               </h2>
               <p className="text-sm leading-relaxed text-muted sm:text-base">
-                The Dream Casa Studio, Bodakdev, SG Highway is our regional base for Ahmedabad
-                projects. Founder Poorti Jain and the team run the same process here as in
-                Indore — a photorealistic 3D render and fixed, itemized BOQ before any site work
-                begins, followed by turnkey execution under one accountable project lead.
+                Our <strong className="font-semibold text-ink">interior design studio SG Highway
+                Ahmedabad</strong> homeowners visit is in Bodakdev, led on the ground by
+                <strong className="font-semibold text-ink"> Poorti Jain interior designer Ahmedabad</strong>
+                clients work with directly, running the same process here as in Indore — a
+                photorealistic 3D render and fixed, itemized BOQ before any site work begins,
+                followed by turnkey execution under one accountable project lead.
               </p>
               <p className="text-sm leading-relaxed text-muted sm:text-base">
                 Every Ahmedabad engagement starts with an on-site or video site audit to record
@@ -77,6 +79,17 @@ export default function InteriorDesignerAhmedabadPage() {
                 marine ply for carcass work and Blum or Hafele hardware for kitchens and wardrobes —
                 the same specification we hold across both studios, so quality doesn&rsquo;t vary by
                 city.
+              </p>
+              <p className="text-sm leading-relaxed text-muted sm:text-base">
+                The Dream Casa Ahmedabad works across two ends of the same standard: as a
+                <strong className="font-semibold text-ink"> residential interior designer in
+                Ahmedabad</strong> for homes and apartments, and as a
+                <strong className="font-semibold text-ink"> luxury interior designer in
+                Ahmedabad</strong> for larger villas and penthouses. What puts us among the top
+                interior designers in Ahmedabad our clients talk to isn&rsquo;t a bigger portfolio —
+                it&rsquo;s being an actual <strong className="font-semibold text-ink">turnkey
+                interior designer in Ahmedabad</strong>, where one team carries the project from
+                design to handover.
               </p>
               <div className="mt-2 grid gap-3 sm:grid-cols-2">
                 {[

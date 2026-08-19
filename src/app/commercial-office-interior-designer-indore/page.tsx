@@ -93,8 +93,10 @@ export default function CommercialOfficeInteriorDesignerPage() {
               <p className="text-sm leading-relaxed text-muted sm:text-base">
                 Commercial projects run on tighter timelines and tighter compliance requirements than
                 residential work — electrical load, fire safety, and business continuity all factor
-                into the plan. We map your space in 3D first, agree the BOQ and phasing with you, then
-                execute on site with one point of contact managing the full fit-out.
+                into the plan. As a commercial office interior designer in Indore and a
+                <strong className="font-semibold text-ink"> commercial office interior designer in
+                Ahmedabad</strong>, we map your space in 3D first, agree the BOQ and phasing with
+                you, then execute on site with one point of contact managing the full fit-out.
               </p>
               <p className="text-sm leading-relaxed text-muted sm:text-base">
                 Office ya showroom ka interior design karwate waqt business band nahi karna padta —

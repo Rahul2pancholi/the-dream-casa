@@ -92,7 +92,9 @@ export default function ModularKitchenDesignerPage() {
               </h2>
               <p className="text-sm leading-relaxed text-muted sm:text-base">
                 A modular kitchen is one of the highest-use spaces in a home, and one of the most
-                expensive to get wrong. We start by measuring your existing plumbing and electrical
+                expensive to get wrong. As both a modular kitchen designer in Indore and a
+                <strong className="font-semibold text-ink"> modular kitchen designer in
+                Ahmedabad</strong>, we start by measuring your existing plumbing and electrical
                 points, model the layout in 3D, and only move to fabrication once you&rsquo;ve
                 approved the exact design, hardware, and finish.
               </p>

@@ -78,6 +78,23 @@ export default function InteriorDesignerIndorePage() {
                 Blum and Hafele as standard, regardless of project size, with a site audit and
                 measurement pass preceding every 3D render.
               </p>
+              <p className="text-sm leading-relaxed text-muted sm:text-base">
+                As a <strong className="font-semibold text-ink">residential interior designer in Indore</strong>,
+                we&rsquo;re often asked what separates the top interior designers in Indore from a
+                local contractor — for us it comes down to one thing: being a genuine
+                <strong className="font-semibold text-ink"> turnkey interior designer in Indore</strong>,
+                where civil, carpentry, electrical and finishing all sit under one accountable team
+                instead of being pieced together by the homeowner.
+              </p>
+              <p className="text-sm leading-relaxed text-muted sm:text-base">
+                For penthouses and villas, we work as a
+                <strong className="font-semibold text-ink"> luxury interior designer in Indore</strong>,
+                pairing imported marble and bespoke woodwork with the same fixed-BOQ discipline. Every
+                project is personally led by founder <strong className="font-semibold text-ink">Poorti
+                Jain interior designer Indore</strong> homeowners recognize by name — which is what
+                <strong className="font-semibold text-ink"> The Dream Casa Indore</strong> studio means
+                in practice: one person accountable for the whole build, not a rotating cast of vendors.
+              </p>
               <div className="mt-2 grid gap-3 sm:grid-cols-2">
                 {[
                   "3D renders before any site work begins",

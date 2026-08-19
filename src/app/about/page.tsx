@@ -110,7 +110,7 @@ export default function AboutPage() {
                   We Don&apos;t Just Design Spaces, We Craft Timeless Sanctuaries.
                 </h2>
                 <p className="text-sm leading-relaxed text-muted sm:text-base">
-                  At <span className="font-semibold text-ink">The Dream Casa</span>, we believe your home should be an authentic extension of your personality. With studios in Indore at Yeshwant Niwas Road and in Ahmedabad at Bodakdev, SG Highway, we bring together spatial innovation, refined aesthetics, and rigorous on-site project management.
+                  At <span className="font-semibold text-ink">The Dream Casa</span>, we believe your home should be an authentic extension of your personality. We&rsquo;re an interior architecture studio Yeshwant Niwas Rd Indore homeowners know well, and in Ahmedabad at Bodakdev, SG Highway, bringing together spatial innovation, refined aesthetics, and rigorous on-site project management.
                 </p>
                 <p className="text-sm leading-relaxed text-muted">
                   From initial 3D visualization to final soft furnishing placement, Founder Poorti Jain and our team oversee every detail to ensure seamless execution without stress or delays.
