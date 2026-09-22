@@ -98,7 +98,7 @@ export default function Hero({ onOpenInquiryModal }: HeroProps) {
               <button
                 type="button"
                 onClick={onOpenInquiryModal}
-                className="inline-flex items-center gap-2 bg-[#a46f47] border border-[#a46f47] px-6 sm:px-8 py-3.5 text-xs font-semibold tracking-[0.15em] text-white uppercase transition-all hover:bg-[#8e5c36] shadow-lg"
+                className="inline-flex items-center gap-2 bg-gold border border-gold px-6 sm:px-8 py-3.5 text-xs font-semibold tracking-[0.15em] text-white uppercase transition-all hover:bg-gold-dark hover:border-gold-dark shadow-lg"
               >
                 Book Design Consultation <ArrowRight className="h-4 w-4" />
               </button>

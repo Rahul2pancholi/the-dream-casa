@@ -32,10 +32,12 @@ export default function SiteHeader({ onOpenInquiryModal }: SiteHeaderProps) {
   return (
     <header
       className={`sticky top-0 z-50 w-full transition-all duration-300 ${
-        mobileMenuOpen ? "bg-cream-light" : "bg-cream-light/95 backdrop-blur-md"
+        mobileMenuOpen
+          ? "bg-cream-light/80 backdrop-blur-2xl backdrop-saturate-200"
+          : "bg-cream-light/35 backdrop-blur-2xl backdrop-saturate-200 shadow-[inset_0_1px_0_0_rgba(255,255,255,0.6)]"
       }`}
     >
-      <div className="relative w-full border-b border-ink/10 px-6 sm:px-10 lg:px-16">
+      <div className="relative w-full border-b border-white/20 px-6 sm:px-10 lg:px-16">
         <div className="mx-auto flex max-w-7xl items-center justify-between py-3">
           {/* Brand Logo (lockup-navy-gold for light header background) */}
           <BrandLogo variant="dark" />
@@ -75,9 +77,9 @@ export default function SiteHeader({ onOpenInquiryModal }: SiteHeaderProps) {
               <button
                 type="button"
                 onClick={onOpenInquiryModal}
-                className="inline-flex items-center gap-1.5 border border-ink bg-[#152741] text-white px-5 py-2.5 text-xs font-semibold tracking-widest uppercase transition-all hover:bg-[#a46f47] hover:border-[#a46f47] whitespace-nowrap shadow-sm"
+                className="inline-flex items-center gap-1.5 border border-gold bg-gold text-white px-5 py-2.5 text-xs font-semibold tracking-widest uppercase transition-all hover:bg-gold-dark hover:border-gold-dark whitespace-nowrap shadow-sm"
               >
-                Book Consultation <ArrowRight className="h-3.5 w-3.5 text-[#a46f47]" />
+                Book Consultation <ArrowRight className="h-3.5 w-3.5 text-white" />
               </button>
             ) : (
               <Link
@@ -139,7 +141,7 @@ export default function SiteHeader({ onOpenInquiryModal }: SiteHeaderProps) {
                   setMobileMenuOpen(false);
                   onOpenInquiryModal();
                 }}
-                className="flex w-full items-center justify-center gap-2 border border-ink bg-[#152741] py-3.5 text-center text-xs font-bold tracking-widest text-white uppercase hover:bg-[#a46f47]"
+                className="flex w-full items-center justify-center gap-2 border border-gold bg-gold py-3.5 text-center text-xs font-bold tracking-widest text-white uppercase hover:bg-gold-dark hover:border-gold-dark"
               >
                 Book Consultation <ArrowRight className="h-4 w-4" />
               </button>

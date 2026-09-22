@@ -82,11 +82,7 @@ const phases = [
   },
 ];
 
-interface ProcessOverviewProps {
-  onOpenInquiryModal?: () => void;
-}
-
-export default function ProcessOverview({ onOpenInquiryModal }: ProcessOverviewProps) {
+export default function ProcessOverview() {
   const [activePhaseIndex, setActivePhaseIndex] = useState<number>(0);
   const activePhase = phases[activePhaseIndex];
 
@@ -96,26 +92,26 @@ export default function ProcessOverview({ onOpenInquiryModal }: ProcessOverviewP
         {/* Section Header */}
         <div className="flex max-w-3xl flex-col items-center gap-1.5 text-center mx-auto mb-8 sm:mb-10">
           {/* Top Flourish Label */}
-          <div className="flex items-center justify-center gap-3 text-[11px] font-semibold tracking-[0.25em] text-[#a46f47] uppercase">
-            <span className="h-px w-8 bg-[#a46f47]/40" />
+          <div className="flex items-center justify-center gap-3 text-[11px] font-semibold tracking-[0.25em] text-gold uppercase">
+            <span className="h-px w-8 bg-gold/40" />
             OUR METHODOLOGY
-            <span className="h-px w-8 bg-[#a46f47]/40" />
+            <span className="h-px w-8 bg-gold/40" />
           </div>
 
           {/* Main Title */}
-          <h2 className="font-serif text-2xl font-normal leading-tight text-[#152741] sm:text-3xl lg:text-4xl">
+          <h2 className="font-serif text-2xl font-normal leading-tight text-ink sm:text-3xl lg:text-4xl">
             From Vision to Reality
           </h2>
 
           {/* Diamond Accent Divider */}
-          <div className="flex items-center justify-center gap-3 text-[#a46f47]/50 my-0.5">
-            <span className="h-px w-10 bg-[#a46f47]/30" />
-            <span className="text-[10px] font-serif rotate-45 border border-[#a46f47]/50 h-1.5 w-1.5 block" />
-            <span className="h-px w-10 bg-[#a46f47]/30" />
+          <div className="flex items-center justify-center gap-3 text-gold/50 my-0.5">
+            <span className="h-px w-10 bg-gold/30" />
+            <span className="text-[10px] font-serif rotate-45 border border-gold/50 h-1.5 w-1.5 block" />
+            <span className="h-px w-10 bg-gold/30" />
           </div>
 
           {/* Subtitle */}
-          <p className="text-xs sm:text-sm leading-relaxed text-[#6B7280] max-w-xl mx-auto">
+          <p className="text-xs sm:text-sm leading-relaxed text-muted max-w-xl mx-auto">
             A considered process, from the first conversation to the final handover.
           </p>
         </div>
@@ -132,31 +128,31 @@ export default function ProcessOverview({ onOpenInquiryModal }: ProcessOverviewP
                   key={number}
                   onClick={() => setActivePhaseIndex(idx)}
                   className={`group relative flex items-center justify-between p-4 sm:p-5 text-left transition-all duration-300 ${isActive
-                      ? "bg-[#152741] text-white shadow-2xl rounded-[18px] z-20 scale-[1.02] border border-[#152741]"
-                      : "bg-transparent text-[#152741] hover:bg-white/50"
+                      ? "bg-ink text-white shadow-2xl rounded-[18px] z-20 scale-[1.02] border border-ink"
+                      : "bg-transparent text-ink hover:bg-white/50"
                     }`}
                 >
                   <div className="flex items-center gap-4 sm:gap-5">
                     {/* Number */}
-                    <span className="font-serif text-3xl sm:text-4xl font-normal text-[#a46f47] shrink-0">
+                    <span className="font-serif text-3xl sm:text-4xl font-normal text-gold shrink-0">
                       {number}
                     </span>
 
                     {/* Vertical Hairline Divider */}
                     <div
-                      className={`h-9 w-px shrink-0 transition-colors ${isActive ? "bg-[#a46f47]/50" : "bg-[#a46f47]/30"
+                      className={`h-9 w-px shrink-0 transition-colors ${isActive ? "bg-gold/50" : "bg-gold/30"
                         }`}
                     />
 
                     {/* Title & Subtitle */}
                     <div>
                       <h3
-                        className={`font-serif text-lg sm:text-xl font-normal leading-tight transition-colors ${isActive ? "text-white" : "text-[#152741]"
+                        className={`font-serif text-lg sm:text-xl font-normal leading-tight transition-colors ${isActive ? "text-white" : "text-ink"
                           }`}
                       >
                         {title}
                       </h3>
-                      <p className="text-[10px] sm:text-[11px] font-semibold tracking-widest text-[#a46f47] uppercase mt-0.5">
+                      <p className="text-[10px] sm:text-[11px] font-semibold tracking-widest text-gold uppercase mt-0.5">
                         {subtitle}
                       </p>
                     </div>
@@ -165,8 +161,8 @@ export default function ProcessOverview({ onOpenInquiryModal }: ProcessOverviewP
                   {/* Right Arrow */}
                   <ArrowRight
                     className={`h-4.5 w-4.5 shrink-0 transition-transform duration-300 ${isActive
-                        ? "text-[#a46f47] translate-x-1"
-                        : "text-[#9CA3AF] group-hover:translate-x-1 group-hover:text-[#a46f47]"
+                        ? "text-gold translate-x-1"
+                        : "text-[#9CA3AF] group-hover:translate-x-1 group-hover:text-gold"
                       }`}
                   />
                 </button>
@@ -182,27 +178,27 @@ export default function ProcessOverview({ onOpenInquiryModal }: ProcessOverviewP
               className="relative p-5 sm:p-7 z-10 flex-1 flex flex-col justify-between transition-all duration-500 animate-in fade-in slide-in-from-bottom-2 duration-300"
             >
               {/* Giant Background Watermark Number */}
-              <span className="absolute right-6 top-2 font-serif text-7xl sm:text-8xl font-light text-[#a46f47]/12 select-none pointer-events-none transition-transform duration-700 hover:scale-105">
+              <span className="absolute right-6 top-2 font-serif text-7xl sm:text-8xl font-light text-gold/12 select-none pointer-events-none transition-transform duration-700 hover:scale-105">
                 {activePhase.number}
               </span>
 
               <div>
                 {/* Stage Badge */}
                 <div className="flex items-center gap-2">
-                  <span className="text-[10px] font-semibold tracking-widest text-[#a46f47] uppercase">
+                  <span className="text-[10px] font-semibold tracking-widest text-gold uppercase">
                     STAGE {activePhase.number}
                   </span>
-                  <span className="h-1 w-1 rounded-full bg-[#a46f47]" />
-                  <span className="text-[10px] font-medium text-[#6B7280]">Phase Overview</span>
+                  <span className="h-1 w-1 rounded-full bg-gold" />
+                  <span className="text-[10px] font-medium text-muted">Phase Overview</span>
                 </div>
 
                 {/* Main Stage Header */}
-                <h3 className="font-serif text-xl sm:text-2xl font-normal text-[#152741] leading-tight mt-1">
+                <h3 className="font-serif text-xl sm:text-2xl font-normal text-ink leading-tight mt-1">
                   {activePhase.mainHeader}
                 </h3>
 
                 {/* Animated Expanding Short Gold Underline */}
-                <div className="h-0.5 w-12 bg-[#a46f47] mt-2 mb-2.5 transition-all duration-500 origin-left" />
+                <div className="h-0.5 w-12 bg-gold mt-2 mb-2.5 transition-all duration-500 origin-left" />
 
                 {/* Description */}
                 <p className="text-xs sm:text-sm leading-relaxed text-[#4B5563] max-w-2xl">
@@ -214,7 +210,7 @@ export default function ProcessOverview({ onOpenInquiryModal }: ProcessOverviewP
               <div className="grid grid-cols-1 md:grid-cols-12 gap-4 mt-5 pt-4 border-t border-[#E8E2D8] items-start">
                 {/* Left: WHAT WE DO */}
                 <div className="md:col-span-7">
-                  <h4 className="text-[10px] font-semibold tracking-widest text-[#a46f47] uppercase mb-2.5">
+                  <h4 className="text-[10px] font-semibold tracking-widest text-gold uppercase mb-2.5">
                     WHAT WE DO
                   </h4>
                   <div className="flex flex-col gap-2">
@@ -223,7 +219,7 @@ export default function ProcessOverview({ onOpenInquiryModal }: ProcessOverviewP
                         key={i}
                         className="flex items-center gap-2.5 text-xs text-[#374151] group/item transition-transform duration-300 hover:translate-x-1"
                       >
-                        <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md border border-[#E8E2D8] bg-[#FAF7F2] text-[#a46f47] transition-colors group-hover/item:border-[#a46f47] group-hover/item:bg-[#a46f47] group-hover/item:text-white shadow-xs">
+                        <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md border border-[#E8E2D8] bg-[#FAF7F2] text-gold transition-colors group-hover/item:border-gold group-hover/item:bg-gold group-hover/item:text-white shadow-xs">
                           <Icon className="h-3.5 w-3.5 stroke-[1.5]" />
                         </div>
                         <span className="leading-snug">{text}</span>
@@ -234,15 +230,15 @@ export default function ProcessOverview({ onOpenInquiryModal }: ProcessOverviewP
 
                 {/* Right: PRIMARY OUTPUT */}
                 <div className="md:col-span-5 border-t md:border-t-0 md:border-l border-[#E8E2D8] pt-3 md:pt-0 md:pl-5">
-                  <h4 className="text-[10px] font-semibold tracking-widest text-[#a46f47] uppercase mb-2.5">
+                  <h4 className="text-[10px] font-semibold tracking-widest text-gold uppercase mb-2.5">
                     PRIMARY OUTPUT
                   </h4>
                   <div className="flex items-start gap-2.5 group/out transition-transform duration-300 hover:translate-x-0.5">
-                    <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-md border border-[#a46f47]/30 bg-[#a46f47]/10 text-[#a46f47] shadow-xs">
+                    <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-md border border-gold/30 bg-gold/10 text-gold shadow-xs">
                       <FileText className="h-4 w-4 stroke-[1.5]" />
                     </div>
                     <div>
-                      <p className="font-serif text-xs sm:text-sm font-medium text-[#152741] leading-snug">
+                      <p className="font-serif text-xs sm:text-sm font-medium text-ink leading-snug">
                         {activePhase.output}
                       </p>
                     </div>
@@ -263,42 +259,6 @@ export default function ProcessOverview({ onOpenInquiryModal }: ProcessOverviewP
                 className="object-cover transition-all duration-700 ease-out group-hover/img:scale-105"
               />
             </div>
-          </div>
-        </div>
-
-        {/* Section Bottom CTA Bar */}
-        <div className="mt-8 flex flex-col sm:flex-row items-center justify-between gap-4 rounded-2xl border border-[#E8E2D8] bg-white p-4 sm:p-5 shadow-sm">
-          <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#a46f47]/15 text-[#a46f47]">
-              <Sparkles className="h-5 w-5" />
-            </div>
-            <div>
-              <h4 className="font-serif text-base sm:text-lg font-medium text-[#152741] leading-snug">
-                Ready to transform your home?
-              </h4>
-              <p className="text-xs text-[#6B7280]">
-                Schedule a free design consultation with Founder Poorti Jain &amp; team.
-              </p>
-            </div>
-          </div>
-
-          <div className="flex items-center gap-3 shrink-0 w-full sm:w-auto">
-            {onOpenInquiryModal ? (
-              <button
-                type="button"
-                onClick={onOpenInquiryModal}
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-[#a46f47] px-6 py-3 text-xs font-semibold text-white uppercase tracking-wider shadow-md hover:bg-[#8e5c36] transition-all w-full sm:w-auto"
-              >
-                Book Free Consultation <ArrowRight className="h-3.5 w-3.5" />
-              </button>
-            ) : (
-              <a
-                href="/contact"
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-[#a46f47] px-6 py-3 text-xs font-semibold text-white uppercase tracking-wider shadow-md hover:bg-[#8e5c36] transition-all w-full sm:w-auto"
-              >
-                Book Free Consultation <ArrowRight className="h-3.5 w-3.5" />
-              </a>
-            )}
           </div>
         </div>
       </div>

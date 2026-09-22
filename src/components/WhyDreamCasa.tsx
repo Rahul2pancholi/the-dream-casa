@@ -38,26 +38,26 @@ export default function WhyDreamCasa() {
         {/* Section Header */}
         <div className="flex max-w-3xl flex-col items-center gap-2 text-center mx-auto">
           {/* Top Flourish Label */}
-          <div className="flex items-center justify-center gap-3 text-xs font-semibold tracking-[0.25em] text-[#a46f47] uppercase">
-            <span className="h-px w-8 bg-[#a46f47]/40" />
+          <div className="flex items-center justify-center gap-3 text-xs font-semibold tracking-[0.25em] text-gold uppercase">
+            <span className="h-px w-8 bg-gold/40" />
             OUR PROCESS
-            <span className="h-px w-8 bg-[#a46f47]/40" />
+            <span className="h-px w-8 bg-gold/40" />
           </div>
 
           {/* Main Title */}
-          <h2 className="font-serif text-3xl font-normal leading-tight text-[#152741] sm:text-4xl lg:text-5xl">
+          <h2 className="font-serif text-3xl font-normal leading-tight text-ink sm:text-4xl lg:text-5xl">
             Thoughtful by Design. Delivered with Precision.
           </h2>
 
           {/* Diamond Accent Divider */}
-          <div className="flex items-center justify-center gap-3 text-[#a46f47]/50 my-0.5">
-            <span className="h-px w-10 bg-[#a46f47]/30" />
-            <span className="text-xs font-serif rotate-45 border border-[#a46f47]/50 h-2 w-2 block" />
-            <span className="h-px w-10 bg-[#a46f47]/30" />
+          <div className="flex items-center justify-center gap-3 text-gold/50 my-0.5">
+            <span className="h-px w-10 bg-gold/30" />
+            <span className="text-xs font-serif rotate-45 border border-gold/50 h-2 w-2 block" />
+            <span className="h-px w-10 bg-gold/30" />
           </div>
 
           {/* Subtitle */}
-          <p className="text-xs sm:text-sm leading-relaxed text-[#6B7280] max-w-xl mx-auto">
+          <p className="text-xs sm:text-sm leading-relaxed text-muted max-w-xl mx-auto">
             A seamless design journey crafted around clarity, collaboration and uncompromised quality.
           </p>
         </div>
@@ -67,13 +67,13 @@ export default function WhyDreamCasa() {
           {/* Desktop Straight Horizontal Connecting Line */}
           <div className="relative hidden lg:block h-20">
             {/* Connecting Line */}
-            <div className="absolute top-1/2 left-16 right-16 h-0.5 -translate-y-1/2 bg-[#a46f47]/40 z-0" />
+            <div className="absolute top-1/2 left-16 right-16 h-0.5 -translate-y-1/2 bg-gold/40 z-0" />
 
             {/* 4 Step Number Circles (01, 02, 03, 04) */}
             <div className="grid grid-cols-4 gap-6 w-full relative z-10 items-center h-full">
               {steps.map(({ number }) => (
                 <div key={number} className="flex justify-center">
-                  <div className="flex h-14 w-14 sm:h-16 sm:w-16 items-center justify-center rounded-full border-2 border-[#a46f47] bg-[#FAF7F2] font-serif text-xl sm:text-2xl font-normal text-[#a46f47] shadow-sm">
+                  <div className="flex h-14 w-14 sm:h-16 sm:w-16 items-center justify-center rounded-full border-2 border-gold bg-[#FAF7F2] font-serif text-xl sm:text-2xl font-normal text-gold shadow-sm">
                     {number}
                   </div>
                 </div>
@@ -90,13 +90,13 @@ export default function WhyDreamCasa() {
               >
                 {/* Text Content */}
                 <div>
-                  <h3 className="font-serif text-lg sm:text-xl font-normal text-[#152741]">
+                  <h3 className="font-serif text-lg sm:text-xl font-normal text-ink">
                     {title}
                   </h3>
-                  <p className="mt-1 text-[10px] sm:text-[11px] font-semibold tracking-widest text-[#a46f47] uppercase">
+                  <p className="mt-1 text-[10px] sm:text-[11px] font-semibold tracking-widest text-gold uppercase">
                     {subtitle}
                   </p>
-                  <p className="mt-2 text-xs leading-relaxed text-[#6B7280] max-w-xs mx-auto">
+                  <p className="mt-2 text-xs leading-relaxed text-muted max-w-xs mx-auto">
                     {desc}
                   </p>
                 </div>

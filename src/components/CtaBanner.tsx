@@ -35,7 +35,7 @@ export default function CtaBanner({ onOpenInquiryModal }: CtaBannerProps) {
               <button
                 type="button"
                 onClick={onOpenInquiryModal}
-                className="bg-[#a46f47] border border-[#a46f47] px-8 py-4 text-xs font-semibold tracking-[0.15em] text-white uppercase transition-all hover:bg-[#8e5c36] shadow-lg"
+                className="bg-gold border border-gold px-8 py-4 text-xs font-semibold tracking-[0.15em] text-white uppercase transition-all hover:bg-gold-dark shadow-lg"
               >
                 Book Free Consultation
               </button>
