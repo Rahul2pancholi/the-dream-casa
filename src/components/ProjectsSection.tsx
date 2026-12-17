@@ -24,15 +24,11 @@ function SelectedWorkTeaser({ limit = 6 }: { limit?: number }) {
     <section className="bg-cream-light px-6 py-24 sm:px-10 lg:px-16" id="portfolio">
       <div className="mx-auto max-w-7xl">
         <div className="flex max-w-2xl flex-col items-start gap-3 text-left">
-          <div className="flex items-center gap-3 text-xs font-semibold tracking-[0.2em] text-gold uppercase">
-            <span className="h-px w-8 bg-gold" />
-            Selected Work
-          </div>
           <h2 className="font-serif text-3xl leading-tight text-ink sm:text-4xl lg:text-5xl">
-            A Curated Look at Recent Work
+            Recent work, built and in design
           </h2>
           <p className="text-sm leading-relaxed text-muted sm:text-base">
-            A mix of completed residences and 3D design concepts — each clearly marked by its current status.
+            Completed homes and 3D design concepts, each marked with where it stands today.
           </p>
         </div>
 

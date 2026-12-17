@@ -1,21 +1,22 @@
 import type { Metadata } from "next";
 import { GoogleAnalytics } from "@next/third-parties/google";
-import { Newsreader, Roboto_Flex } from "next/font/google";
+import { Marcellus, Albert_Sans } from "next/font/google";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import ConsultationModal from "@/components/ConsultationModal";
 import NoImageContextMenu from "@/components/NoImageContextMenu";
 import "./globals.css";
 
-const playfair = Newsreader({
-  variable: "--font-playfair",
+// Marcellus: inscriptional Roman capitals, the lettering cut into stone and
+// marble. Albert Sans: quiet body face with tabular figures for BOQ tables.
+const display = Marcellus({
+  variable: "--font-display",
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600"],
-  style: ["normal", "italic"],
+  weight: "400",
   display: "swap",
 });
 
-const inter = Roboto_Flex({
-  variable: "--font-inter",
+const body = Albert_Sans({
+  variable: "--font-body",
   subsets: ["latin"],
   display: "swap",
 });
@@ -255,7 +256,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html
       lang="en"
-      className={`${playfair.variable} ${inter.variable} h-full antialiased`}
+      className={`${display.variable} ${body.variable} h-full antialiased`}
     >
       <head>
         <script
