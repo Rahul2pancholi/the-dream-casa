@@ -47,7 +47,7 @@ export default function BrandLogo({ variant = "dark", className = "" }: BrandLog
       {/* Clean Non-Wrapping Typography Lockup */}
       <div className="flex flex-col text-left justify-center shrink-0">
         <span
-          className="font-serif text-xl sm:text-2xl font-medium leading-none tracking-tight whitespace-nowrap"
+          className="font-serif text-xl sm:text-2xl leading-none tracking-tight whitespace-nowrap"
           style={{ color: textColor }}
         >
           The Dream Casa

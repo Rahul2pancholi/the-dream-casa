@@ -8,8 +8,8 @@
   --color-primary: #152741;
   --color-primary-dark: #0e1b2e;
   --color-primary-light: #1e3556;
-  --color-cream: #e7e4de;
-  --color-cream-light: #f4f3f0;
+  --color-cream: #e4e3de; /* lime plaster */
+  --color-cream-light: #f1f0ec;
   --color-cream-dark: #dbd6cd;
   --color-card: #fbfaf9;
   --color-gold: #a46f47;
@@ -20,6 +20,11 @@
   --color-secondary: #657381;
   --color-faint: #8f99a3;
   --color-nav: #4c555d;
+
+  /* Material tones — Kota stone floor and fluted glass */
+  --color-kota: #6b7265;
+  --color-kota-dark: #4f554a;
+  --color-glass: #c8d1ce;
 
   /* Dark surface tones — hero overlay background, modal dark inputs, footer */
   --color-charcoal: #0e1b2e;
@@ -37,17 +42,22 @@
   /* RGB triplets, for rgba() use in gradients/shadows */
   --color-gold-rgb: 164, 111, 71;
   --color-charcoal-rgb: 14, 27, 46;
-  --color-cream-glow-rgb: 231, 228, 222;
+  --color-cream-glow-rgb: 228, 227, 222;
 }
 
 @theme inline {
+  --font-serif: var(--font-display), Georgia, serif;
+  --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  --color-kota: #6b7265;
+  --color-kota-dark: #4f554a;
+  --color-glass: #c8d1ce;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-primary: #152741;
   --color-primary-dark: #0e1b2e;
   --color-primary-light: #1e3556;
-  --color-cream: #e7e4de;
-  --color-cream-light: #f4f3f0;
+  --color-cream: #e4e3de;
+  --color-cream-light: #f1f0ec;
   --color-cream-dark: #dbd6cd;
   --color-card: #fbfaf9;
   --color-gold: #a46f47;
@@ -83,4 +93,18 @@
 img {
   -webkit-user-drag: none;
   user-select: none;
+}
+
+/* Prices and quantities line up like an itemised BOQ */
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
 }

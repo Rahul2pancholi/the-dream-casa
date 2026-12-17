@@ -187,7 +187,7 @@ export default function ContactPage() {
                       <div className="flex h-12 w-12 items-center justify-center rounded-full bg-emerald-600 text-white shadow-md">
                         <CheckCircle2 className="h-7 w-7" />
                       </div>
-                      <h3 className="font-serif text-lg font-bold text-emerald-950">
+                      <h3 className="font-serif text-lg text-emerald-950">
                         Inquiry Sent Successfully!
                       </h3>
                       <p className="text-xs leading-relaxed text-emerald-800 max-w-md">

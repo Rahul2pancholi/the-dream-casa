@@ -194,7 +194,7 @@ export default async function BlogPostDetailPage({ params }: BlogSlugProps) {
 
             <div className="mt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between border-t border-white/10 pt-6 gap-4">
               <div className="flex items-center gap-3">
-                <div className="flex h-11 w-11 items-center justify-center rounded-full bg-gold text-white font-serif font-bold shadow-md">
+                <div className="flex h-11 w-11 items-center justify-center rounded-full bg-gold text-white font-serif shadow-md">
                   PJ
                 </div>
                 <div>
@@ -240,7 +240,7 @@ export default async function BlogPostDetailPage({ params }: BlogSlugProps) {
 
               {/* Founder Spotlight Box */}
               <div className="mt-14 border border-ink/10 bg-cream/70 p-6 sm:p-8 flex flex-col sm:flex-row items-center gap-6">
-                <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-gold text-white font-serif text-2xl font-bold shadow-md">
+                <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-gold text-white font-serif text-2xl shadow-md">
                   PJ
                 </div>
                 <div className="flex flex-col text-center sm:text-left gap-2">

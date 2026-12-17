@@ -5,23 +5,23 @@ import Image from "next/image";
 const materials = [
   {
     image: "/images/eklavya/image-18-1.jpg",
-    caption: "Fluted Wood & Cane",
+    caption: "Fluted wood and cane",
   },
   {
     image: "/images/eklavya/image-15-1.jpg",
-    caption: "Imported Marble",
+    caption: "Imported marble",
   },
   {
     image: "/images/kids-room/kids-room-02.jpg",
-    caption: "Painted Cabinetry",
+    caption: "Painted cabinetry",
   },
   {
     image: "/images/projects/master-bedroom-02.jpg",
-    caption: "Glass & Mirror",
+    caption: "Glass and mirror",
   },
   {
     image: "/images/projects/present-room-01.jpg",
-    caption: "Warm Timber",
+    caption: "Warm timber",
   },
 ];
 
@@ -30,22 +30,18 @@ export default function MaterialityStrip() {
     <section className="bg-cream-light px-6 py-24 sm:px-10 lg:px-16">
       <div className="mx-auto max-w-7xl">
         <div className="flex max-w-2xl flex-col items-start gap-3 text-left">
-          <div className="flex items-center gap-3 text-xs font-semibold tracking-[0.2em] text-gold uppercase">
-            <span className="h-px w-8 bg-gold" />
-            Materiality
-          </div>
           <h2 className="font-serif text-3xl leading-tight text-ink sm:text-4xl lg:text-5xl">
-            Materials with Intention
+            Materials chosen for how they age
           </h2>
-          <p className="text-sm leading-relaxed text-muted sm:text-base">
-            Marble, brass, timber and glass, chosen for how they age and how they feel — not just how they photograph.
+          <p className="text-base leading-relaxed text-ink/75">
+            Marble, brass, timber and glass. We pick each one for how it feels underhand and how it wears over years of daily use.
           </p>
         </div>
 
         <div className="mt-14 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
           {materials.map(({ image, caption }) => (
-            <div key={image + caption} className="flex flex-col gap-3">
-              <div className="relative aspect-square w-full overflow-hidden border border-ink/10">
+            <figure key={image + caption} className="flex flex-col gap-3 bg-cream p-2 pb-3">
+              <div className="relative aspect-square w-full overflow-hidden">
                 <Image
                   src={image}
                   alt={caption}
@@ -54,10 +50,10 @@ export default function MaterialityStrip() {
                   className="object-cover"
                 />
               </div>
-              <span className="text-xs font-semibold tracking-wide text-ink uppercase">
+              <figcaption className="px-1 text-sm text-ink">
                 {caption}
-              </span>
-            </div>
+              </figcaption>
+            </figure>
           ))}
         </div>
       </div>
